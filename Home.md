@@ -1,4 +1,5 @@
-Welcome to the proyecto-wtpc wiki!
+Proyecto-wtpc wiki!
+
 Proyecto I: Análisis sistemático de archivos de audio almacenados en directorios. 
 
 Contenidos: Manipulación de archivos. Esto es útil  porque podrán generar gráficos, hacer alguna manipulación de señal usando librerías (scipy, numpy, matplotlib) y hacer algunos loop “inteligentes” sobre archivos. 
